@@ -10,7 +10,7 @@
 <meta property="og:description" content="With the blessings of Lord Ganesha and the love of both families. 27th & 28th December 2026, Wardha.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Dancing+Script:wght@500;600&family=Noto+Serif+Devanagari:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Dancing+Script:wght@500;600&family=Noto+Serif+Devanagari:wght@500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 
 <!-- =====================================================================
      CONFIG — edit here. Put the photo files in the SAME folder as this file
@@ -76,7 +76,7 @@ nav ul a:hover{color:var(--maroon)}
 
 /* ============ PLANE + PATH + DUST ============ */
 #trail{position:absolute;top:0;left:0;z-index:0;pointer-events:none;overflow:hidden;max-width:100%}
-#trail path.dash{fill:none;stroke:var(--gold);stroke-width:1.6;stroke-dasharray:3 9;stroke-linecap:round;opacity:.65}
+#trail path.dash{fill:none;stroke:rgba(197,155,71,.42);stroke-width:1.1;stroke-dasharray:3 5;stroke-linecap:round}
 #plane{will-change:transform}
 .dust{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
 .dust i{position:absolute;top:-20px;border-radius:50%;opacity:0;animation:fall linear infinite}
@@ -226,50 +226,66 @@ footer.end .with{margin-top:8px;color:#5a4a42}
    Nothing inside the invitation itself is modified by this block.
    ===================================================================== */
 html.gate-lock,html.gate-lock body{overflow:hidden}
-#gate{position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;z-index:9999;perspective:1600px;overflow:hidden;cursor:pointer;touch-action:none;overscroll-behavior:contain;-webkit-tap-highlight-color:transparent;outline:none;opacity:1;transition:opacity .3s ease}
+#gate{position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;z-index:9999;perspective:1600px;overflow:hidden;cursor:pointer;touch-action:none;overscroll-behavior:contain;-webkit-tap-highlight-color:transparent;outline:none;opacity:1;transition:opacity .3s ease;background:#2E0910}
 #gate.done{opacity:0}
-#gate .door{position:absolute;top:0;bottom:0;width:50%;transform-style:preserve-3d;background-color:#360D15;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56'%3E%3Cpath d='M28 0 56 28 28 56 0 28Z' fill='none' stroke='%2344121C' stroke-width='2'/%3E%3C/svg%3E");
-  overflow:hidden;will-change:transform;transition:transform 1.4s cubic-bezier(.645,.045,.355,1) .35s,box-shadow 1.4s cubic-bezier(.645,.045,.355,1) .35s}
-#gate .gl{left:0;transform-origin:left center;box-shadow:inset -22px 0 34px -14px rgba(0,0,0,.5)}
-#gate .gr{right:0;transform-origin:right center;box-shadow:inset 22px 0 34px -14px rgba(0,0,0,.5)}
+#gate .door{position:absolute;top:0;bottom:0;width:50%;transform-style:preserve-3d;overflow:hidden;will-change:transform;
+  transition:transform 1.4s cubic-bezier(.645,.045,.355,1) .35s,box-shadow 1.4s cubic-bezier(.645,.045,.355,1) .35s}
+#gate .gl{left:0;transform-origin:left center;box-shadow:inset -10px 0 10px -6px rgba(0,0,0,.22);
+  background:linear-gradient(90deg,#8a6420,#e6c66f 50%,#8a6420) 0 0/5px 100% no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72'%3E%3Cpath d='M36 0 72 36 36 72 0 36Z' fill='%23ffffff' fill-opacity='.03' stroke='%23C59B47' stroke-opacity='.11' stroke-width='1'/%3E%3C/svg%3E"),radial-gradient(ellipse at 100% 50%,#4a1522,transparent 75%),linear-gradient(180deg,#38101a,#2b0810);background-color:#2E0910}
+#gate .gr{right:0;transform-origin:right center;box-shadow:inset 10px 0 10px -6px rgba(0,0,0,.22);
+  background:linear-gradient(90deg,#8a6420,#e6c66f 50%,#8a6420) 100% 0/5px 100% no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72'%3E%3Cpath d='M36 0 72 36 36 72 0 36Z' fill='%23ffffff' fill-opacity='.03' stroke='%23C59B47' stroke-opacity='.11' stroke-width='1'/%3E%3C/svg%3E"),radial-gradient(ellipse at 0% 50%,#4a1522,transparent 75%),linear-gradient(180deg,#38101a,#2b0810);background-color:#2E0910}
 #gate.open .gl{transform:rotateY(105deg);box-shadow:inset -90px 0 80px -20px rgba(0,0,0,.75)}
 #gate.open .gr{transform:rotateY(-105deg);box-shadow:inset 90px 0 80px -20px rgba(0,0,0,.75)}
 #gate.open{pointer-events:none}
-#gate .mand{position:absolute;top:50%;width:min(1000px,170vmin);aspect-ratio:1;opacity:.2;pointer-events:none}
+#gate .mand{position:absolute;top:50%;width:min(1000px,170vmin);aspect-ratio:1;opacity:.13;pointer-events:none}
 #gate .gl .mand{right:0;transform:translate(50%,-50%)}
 #gate .gr .mand{left:0;transform:translate(-50%,-50%)}
 #gate .mand svg{width:100%;height:100%;display:block}
-#gate .door::before{content:"";position:absolute;inset:14px 0 14px 14px;border:1px solid #C59B47;border-right:0;opacity:.9}
-#gate .gr::before{inset:14px 14px 14px 0;border:1px solid #C59B47;border-left:0}
-#gate .gl::after{content:"";position:absolute;top:0;bottom:0;right:0;width:1.5px;background:linear-gradient(#C59B47,#ecd699 50%,#C59B47)}
-#gate .fil{position:absolute;width:clamp(56px,14vw,88px);height:clamp(56px,14vw,88px);color:#C59B47}
-#gate .tl{top:14px;left:14px}#gate .bl{bottom:14px;left:14px;transform:scaleY(-1)}
-#gate .tr{top:14px;right:14px;transform:scaleX(-1)}#gate .br{bottom:14px;right:14px;transform:scale(-1,-1)}
-#gate .hinge{position:absolute;width:12px;height:52px;border-radius:2px;border:1px solid #5a4217;background:linear-gradient(90deg,#7a5a20,#ecd699,#7a5a20)}
-#gate .gl .hinge{left:2px}#gate .gr .hinge{right:2px}
-#gate .hinge.a{top:22%}#gate .hinge.b{top:50%;margin-top:-26px}#gate .hinge.c{bottom:22%}
-#gate .stud{position:absolute;width:11px;height:11px;transform:rotate(45deg);background:linear-gradient(135deg,#ecd699,#9b7527);border:1px solid #5a4217}
-#gate .gl .stud{right:-5px}#gate .gr .stud{left:-5px}
-#gate .stud.s1{top:18%}#gate .stud.s2{top:34%}#gate .stud.s3{bottom:34%}#gate .stud.s4{bottom:18%}
+/* inset double-line panel frames */
+#gate .door::before{content:"";position:absolute;inset:23px 12px 24px 12px;border:1px solid rgba(197,155,71,.75);outline:1px solid rgba(197,155,71,.3);outline-offset:-4px}
+#gate .gr::before{inset:23px 12px 24px 12px}
+/* centre seam band: hairline + gold bar on each half */
+#gate .gl::after,#gate .gr::after{content:"";position:absolute;top:0;bottom:0;width:12px}
+#gate .gl::after{right:0;background:linear-gradient(90deg,rgba(197,155,71,.85) 0 1px,transparent 1px 7.5px,#c9a24d 7.5px 12px)}
+#gate .gr::after{left:0;background:linear-gradient(270deg,rgba(197,155,71,.85) 0 1px,transparent 1px 7.5px,#c9a24d 7.5px 12px)}
+#gate .fil{position:absolute;width:52px;height:52px;color:#C59B47}
+#gate .tl{top:23px;left:12px}#gate .bl{bottom:24px;left:12px;transform:scaleY(-1)}
+#gate .tr{top:23px;right:12px;transform:scaleX(-1)}#gate .br{bottom:24px;right:12px;transform:scale(-1,-1)}
+/* edge hinge bars */
+#gate .hinge{position:absolute;width:30px;height:6px}
+#gate .gl .hinge{left:5px;background:linear-gradient(90deg,#e0bd62,rgba(224,189,98,0))}
+#gate .gr .hinge{right:5px;background:linear-gradient(270deg,#e0bd62,rgba(224,189,98,0))}
+#gate .hinge.a{top:18%}#gate .hinge.b{display:none}#gate .hinge.c{top:81%}
+#gate .gdia{position:absolute;left:50%;bottom:11%;transform:translateX(-50%);display:flex;gap:18px;z-index:2;transition:opacity .35s ease}
+#gate .gdia i{width:9px;height:9px;transform:rotate(45deg);background:#C59B47}
+#gate.open .gdia{opacity:0}
 #gate .seal{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;isolation:isolate;width:max-content;max-width:96vw;
-  display:flex;flex-direction:column;align-items:center;gap:clamp(10px,2.2vh,20px);transition:opacity .35s ease,transform .35s ease}
+  display:flex;flex-direction:column;align-items:center;gap:0;transition:opacity .35s ease,transform .35s ease}
 #gate.open .seal{opacity:0;transform:translate(-50%,-50%) scale(.96)}
-#gate .shrine{position:relative;width:clamp(62px,12.5vh,90px);aspect-ratio:100/124}
-#gate .shrine svg{position:absolute;inset:0;width:100%;height:100%;color:#C59B47}
-#gate .shrine img{position:absolute;left:50%;top:57%;width:60%;height:auto;transform:translate(-50%,-50%)}
-#gate .medalwrap{position:relative;display:grid;place-items:center}
+/* Ganesha arch shrine */
+#gate .shrine{position:relative;z-index:3;height:clamp(104px,18.5vh,150px);aspect-ratio:100/120;margin-bottom:clamp(24px,5.7vh,37px)}
+#gate .shrine svg{position:absolute;inset:0;width:100%;height:100%;color:#C9A24D;overflow:visible}
+#gate .shrine img{position:absolute;left:50%;top:56%;width:64%;max-height:60%;object-fit:contain;transform:translate(-50%,-50%);filter:brightness(1.5) saturate(1.15) drop-shadow(0 0 6px rgba(197,155,71,.45))}
+/* S & R medallion */
+#gate .medalwrap{position:relative;display:grid;place-items:center;margin-bottom:clamp(24px,5.7vh,37px)}
 #gate .medal{--m:clamp(172px,27vh,208px);position:relative;width:var(--m);height:var(--m);border-radius:50%;font-size:calc(var(--m)*.0625);
-  display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 30%,#4a1220,#360D15 70%);
-  box-shadow:0 0 0 2px #360D15,0 0 0 3px #C59B47,0 0 0 7px #360D15,0 0 0 8px #C59B47,0 14px 44px rgba(0,0,0,.55)}   /* double gold rings */
+  display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 36%,#5c1a2a 0%,#3b101b 55%,#2E0910 100%);
+  box-shadow:0 0 0 4px #C9A24D,0 0 60px rgba(197,155,71,.14),0 16px 44px rgba(0,0,0,.5)}
 #gate .ticks{position:absolute;inset:0;width:100%;height:100%}
-#gate .mono{display:flex;align-items:baseline;gap:.28em;font-family:var(--serif);font-weight:500;font-size:3.3em;line-height:1;color:#F4EDE2}
-#gate .mono i{color:#C59B47;font-size:.72em}
-#gate .dot{color:#C59B47;font-size:1.7em;line-height:1;margin:.2em 0 .25em}
-#gate .gdate{font-family:var(--sans);font-size:.74em;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:#C59B47;white-space:nowrap}
-#gate .plaque{display:flex;align-items:center;gap:10px}
-#gate .plaque::before,#gate .plaque::after{content:"";width:clamp(26px,9vw,64px);height:1px;background:#C59B47}
-#gate .plaque span{padding:10px 22px;border:1px solid #C59B47;background:#360D15;font-family:var(--deva);font-weight:600;font-size:clamp(.98rem,2.6vh,1.1rem);color:#C59B47;white-space:nowrap}
-#gate .cue{font-family:var(--sans);font-size:.62rem;font-weight:500;letter-spacing:.26em;text-transform:uppercase;color:#E7D4B5;text-align:center;line-height:1.8;padding:0 12px;animation:gatePulse 2.2s ease-in-out infinite}
+#gate .orbit{position:absolute;inset:-12.5%;width:125%;height:125%;pointer-events:none;overflow:visible}
+#gate .mono{display:flex;align-items:baseline;gap:.2em;font-family:var(--serif);font-weight:500;font-size:3.9em;line-height:1;color:#EBD08E;letter-spacing:.04em}
+#gate .mono b{font-weight:500}
+#gate .mono i{color:#D9B25A;font-size:.8em;font-style:italic;font-weight:500;letter-spacing:0}
+#gate .dvd{display:flex;align-items:center;gap:.5em;margin:.75em 0 .7em}
+#gate .dvd::before,#gate .dvd::after{content:"";width:3.2em;height:1px;background:linear-gradient(90deg,transparent,#C59B47)}
+#gate .dvd::after{transform:scaleX(-1)}
+#gate .dvd em{width:.46em;height:.46em;background:#C59B47;transform:rotate(45deg)}
+#gate .gdate{font-family:var(--serif);font-size:1.02em;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#D9B25A;white-space:nowrap}
+/* invocation plaque */
+#gate .plaque{display:flex;align-items:center;justify-content:center;gap:10px;width:min(66vw,238px);padding:10px 12px;margin-bottom:clamp(12px,3vh,20px);border:1px solid rgba(197,155,71,.7);border-radius:6px;background:#32100a;background:#33101a;box-sizing:border-box}
+#gate .plaque::before,#gate .plaque::after{content:"";flex:0 0 18px;height:1px;background:#C59B47;opacity:.85}
+#gate .plaque span{font-family:var(--deva);font-weight:500;font-size:clamp(.9rem,2.4vh,1.05rem);color:#C59B47;white-space:nowrap}
+#gate .cue{font-family:var(--sans);font-size:.6rem;font-weight:300;letter-spacing:.28em;text-transform:uppercase;color:#E7D4B5;text-align:center;line-height:1.8;padding:0 12px;animation:gatePulse 2.2s ease-in-out infinite}
 @keyframes gatePulse{0%,100%{opacity:.45}50%{opacity:1}}
 @media(prefers-reduced-motion:reduce){#gate .cue{animation:none}}
 </style>
@@ -288,28 +304,29 @@ html.gate-lock,html.gate-lock body{overflow:hidden}
 <div id="gate" role="button" tabindex="0" aria-label="Open the wedding invitation">
   <div class="door gl"><div class="mand"></div>
     <svg class="fil tl"><use href="#gf"/></svg><svg class="fil bl"><use href="#gf"/></svg>
-    <i class="hinge a"></i><i class="hinge b"></i><i class="hinge c"></i>
-    <i class="stud s1"></i><i class="stud s2"></i><i class="stud s3"></i><i class="stud s4"></i>
+    <i class="hinge a"></i><i class="hinge c"></i>
   </div>
   <div class="door gr"><div class="mand"></div>
     <svg class="fil tr"><use href="#gf"/></svg><svg class="fil br"><use href="#gf"/></svg>
-    <i class="hinge a"></i><i class="hinge b"></i><i class="hinge c"></i>
-    <i class="stud s1"></i><i class="stud s2"></i><i class="stud s3"></i><i class="stud s4"></i>
+    <i class="hinge a"></i><i class="hinge c"></i>
   </div>
+  <div class="gdia" aria-hidden="true"><i></i><i></i></div>
   <div class="seal">
     <div class="shrine">
-      <svg viewBox="0 0 100 124" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round">
-        <path d="M6 120V52C6 22 26 4 50 4s44 18 44 48v68z"/><path d="M13 120V53C13 27 29 11 50 11s37 16 37 42v67" opacity=".55"/>
-        <circle cx="50" cy="4" r="2.4" fill="currentColor"/><path d="M2 120h96"/></svg>
+      <svg viewBox="0 0 100 120" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true">
+        <defs><radialGradient id="nicheG" cx=".5" cy=".55" r=".62"><stop offset="0" stop-color="#5a1a2c"/><stop offset="1" stop-color="#2E0910"/></radialGradient></defs>
+        <path d="M50 1.5v6M46.5 8h7"/><circle cx="50" cy="2.4" r="1.7" fill="currentColor" stroke="none"/>
+        <path d="M9 106V55C9 39 25 29 38 20C43.5 16.5 47.5 13.5 50 9C52.5 13.5 56.5 16.5 62 20C75 29 91 39 91 55V106Z" fill="url(#nicheG)"/>
+        <path d="M14 106V56C14 42 28 33 40 25C45 21.5 48.5 18.5 50 15C51.5 18.5 55 21.5 60 25C72 33 86 42 86 56V106" opacity=".5"/>
+        <rect x="3" y="106" width="94" height="5" fill="#2E0910"/><rect x="8" y="111" width="84" height="4" fill="#2E0910"/></svg>
       <img id="gateGanesh" alt="" width="60">
     </div>
     <div class="medalwrap">
-            <div class="medal">
-        <svg class="ticks" viewBox="0 0 200 200" fill="none" stroke="#C59B47" aria-hidden="true">
-          <circle cx="100" cy="100" r="91" stroke-width="5" pathLength="90" stroke-dasharray=".35 .65"/>
-          <circle cx="100" cy="100" r="84" stroke-width=".8" opacity=".6"/></svg>
-        <div class="mono"><b style="font-weight:500">S</b><i>&amp;</i><b style="font-weight:500">R</b></div>
-        <span class="dot">·</span>
+      <div class="medal">
+        <svg class="ticks" viewBox="0 0 200 200" fill="none" stroke="#C59B47" aria-hidden="true"><circle cx="100" cy="100" r="86" stroke-width=".8" opacity=".85"/></svg>
+        <svg class="orbit" viewBox="-125 -125 250 250" fill="#C59B47" aria-hidden="true"><circle r="113" fill="none" stroke="#C59B47" stroke-width=".7" opacity=".8"/><circle r="121" fill="none" stroke="#C59B47" stroke-width=".6" stroke-dasharray="1.2 2.6" opacity=".75"/><rect x="-3" y="-3" width="6" height="6" transform="rotate(0.0) translate(0 -117) rotate(45)"/><path d="M0 -114q2.7 -3.6 0 -7.2q-2.7 3.6 0 7.2z" transform="rotate(22.5)"/><path d="M0 -114q2.7 -3.6 0 -7.2q-2.7 3.6 0 7.2z" transform="rotate(45.0)"/><path d="M0 -114q2.7 -3.6 0 -7.2q-2.7 3.6 0 7.2z" transform="rotate(67.5)"/><rect x="-3" y="-3" width="6" height="6" transform="rotate(90.0) translate(0 -117) rotate(45)"/><path d="M0 -114q2.7 -3.6 0 -7.2q-2.7 3.6 0 7.2z" transform="rotate(112.5)"/><path d="M0 -114q2.7 -3.6 0 -7.2q-2.7 3.6 0 7.2z" transform="rotate(135.0)"/><path d="M0 -114q2.7 -3.6 0 -7.2q-2.7 3.6 0 7.2z" transform="rotate(157.5)"/><rect x="-3" y="-3" width="6" height="6" transform="rotate(180.0) translate(0 -117) rotate(45)"/><path d="M0 -114q2.7 -3.6 0 -7.2q-2.7 3.6 0 7.2z" transform="rotate(202.5)"/><path d="M0 -114q2.7 -3.6 0 -7.2q-2.7 3.6 0 7.2z" transform="rotate(225.0)"/><path d="M0 -114q2.7 -3.6 0 -7.2q-2.7 3.6 0 7.2z" transform="rotate(247.5)"/><rect x="-3" y="-3" width="6" height="6" transform="rotate(270.0) translate(0 -117) rotate(45)"/><path d="M0 -114q2.7 -3.6 0 -7.2q-2.7 3.6 0 7.2z" transform="rotate(292.5)"/><path d="M0 -114q2.7 -3.6 0 -7.2q-2.7 3.6 0 7.2z" transform="rotate(315.0)"/><path d="M0 -114q2.7 -3.6 0 -7.2q-2.7 3.6 0 7.2z" transform="rotate(337.5)"/></svg>
+        <div class="mono"><b>S</b><i>&amp;</i><b>R</b></div>
+        <span class="dvd" aria-hidden="true"><em></em></span>
         <span class="gdate">27 &amp; 28 Dec 2026</span>
       </div>
     </div>
@@ -707,4 +724,3 @@ $('filters').addEventListener('click', e => {
 </script>
 </body>
 </html>
-
