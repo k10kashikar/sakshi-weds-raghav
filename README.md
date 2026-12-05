@@ -5,7 +5,7 @@
 
 <!-- TYPING HERO SUBTITLE -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=700&size=24&duration=3000&pause=1000&color=8B263E&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=75&lines=%E2%9C%A8+Two+Hearts%2C+One+Royal+Celebration+%E2%9C%A8;%F0%9F%92%8D+Join+Us+in+Wardha+%7C+27th+%26+28th+December+2026+%F0%9F%92%8D" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=700&size=24&duration=3000&pause=1000&color=8B263E&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=75&lines=%E2%9C%A8+Two+Hearts%2C+One+Royal+Celebration+%E2%9C%A8;%F0%9F%92%8D+Save+the+Date+%7C+27th+%26+28th+December+2026+%F0%9F%92%8D" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -14,7 +14,7 @@
 <p>
   <img src="https://img.shields.io/badge/WEDDING-SAKSHI%20%26%20RAGHAV-5B1829?style=for-the-badge&logo=sparkles&logoColor=FAF6F0" alt="Wedding Badge"/>
   <img src="https://img.shields.io/badge/DATES-DEC%2027--28%2C%202026-C59B47?style=for-the-badge&logo=googlecalendar&logoColor=5B1829" alt="Dates Badge"/>
-  <img src="https://img.shields.io/badge/VENUE-WARDHA%2C%20MAHARASHTRA-8B263E?style=for-the-badge&logo=googlemaps&logoColor=FAF6F0" alt="Venue Badge"/>
+  <img src="https://img.shields.io/badge/CITY-WARDHA%2C%20MH-8B263E?style=for-the-badge&logo=googlemaps&logoColor=FAF6F0" alt="City Badge"/>
   <img src="https://img.shields.io/badge/DEPLOY-GITHUB%20ACTIONS-24292F?style=for-the-badge&logo=githubactions&logoColor=C59B47" alt="Deploy Badge"/>
 </p>
 
@@ -34,9 +34,9 @@
     <td width="60%" valign="top">
       <h3>✨ Key Highlights & Experience</h3>
       <ul>
+        <li>🚪 <b>3D Palace Door Entrance:</b> Interactive hinged palace doors that swing open to reveal the invitation.</li>
         <li>🎨 <b>Heritage Aesthetic:</b> Custom geometric lattice backdrop, double-bordered antique gold frames, and <i>Cormorant Garamond</i> editorial typography.</li>
         <li>🪙 <b>Interactive Scratch-to-Reveal:</b> HTML5 Canvas gold-foil scratch card with dynamic sparkle bursts and threshold auto-reveal.</li>
-        <li>👨‍👩‍👦 <b>Hosts & Revered Elders:</b> Symmetrical side-by-side invitation cards honoring the Kashikar family & grandparents.</li>
         <li>📱 <b>Mobile-First Luxury:</b> Fluidly adapts from widescreen desktop showcases to single-column handheld invitation cards.</li>
         <li>⚡ <b>Zero-Bloat Architecture:</b> Pure semantic HTML5, modern CSS Grid/Flexbox, and vanilla JavaScript—zero framework overhead.</li>
       </ul>
@@ -51,28 +51,13 @@
 
 ---
 
-## 🗓️ Wedding Celebrations & Venue
+## 🗓️ Event Overview
 
 <div align="center">
 
-| 🎊 Celebration | 📅 Dates | 📍 Location | 🏛️ Host Residence |
+| 🎊 Celebration | 📅 Dates | 📍 City | 🏛️ Venue |
 | :--- | :---: | :---: | :--- |
-| **Sakshi Weds Raghav** | **Dec 27 – 28, 2026** | **Wardha, Maharashtra** | *Thakre Chowk, Main Road Deoli, Wardha - 442101* |
-
-</div>
-
----
-
-## 🏛️ With Love & Blessings
-
-<div align="center">
-
-| 💌 A Cordial Invitation From | 🙏 In Reverence & Love |
-| :---: | :---: |
-| **Smt. Rashmi Rahul Kashikar** | **Smt. Nilaprabha Prafulchandra Kashikar** |
-| **Sh. Rahul Prafulchandra Kashikar** | **Late Sh. Prafulchandra M. Kashikar** |
-| **& Chi. Ketan Rahul Kashikar** | **Smt. Saroj Ravi Kashikar** |
-| *Deoli, Wardha - 442101* | **Sh. Ravi M. Kashikar** |
+| **Sakshi Weds Raghav** | **Dec 27 – 28, 2026** | **Wardha, Maharashtra** | **Pratapgad Banquet Hall** |
 
 </div>
 
@@ -98,4 +83,4 @@ sakshi-weds-raghav/
 │       └── ⚙️ static.yml        # Static asset hosting workflow
 ├── 📂 site/
 │   └── 🌐 index.html            # Complete self-contained luxury wedding microsite
-└── 📖 README.md                 # You are here!
+└── 📖 README.md                 # Project showcase
