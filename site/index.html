@@ -177,6 +177,18 @@ nav ul a:hover{color:var(--maroon)}
 .hosts p{color:#5a4a42;font-size:1.1rem}
 .hosts h3.hnames{display:flex;flex-direction:column;align-items:center;gap:.28em;line-height:1.3}
 .hosts h3.hnames span{display:block;white-space:nowrap;font-size:clamp(1.05rem,4.3vw,1.55rem);max-width:100%}
+/* two equal boxes side by side on desktop, stacked on mobile */
+.hosts-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:stretch;max-width:1000px;margin:0 auto}
+.hosts-grid .hosts{max-width:none;margin:0;display:flex;flex-direction:column;justify-content:flex-start;padding:2.25rem 2rem}
+.hosts-grid .hosts .eyebrow{margin:0}
+/* gold hairline + diamond ornament under each header */
+.hosts-grid .hosts .eyebrow::after{content:"";display:block;width:60px;height:9px;margin:.65rem auto 1.25rem;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='9' viewBox='0 0 60 9'%3E%3Cpath d='M0 4.5H24M36 4.5H60' stroke='%23C59B47' stroke-width='1'/%3E%3Cpath d='M30 1.5 33 4.5 30 7.5 27 4.5Z' fill='%23C59B47'/%3E%3C/svg%3E") center/60px 9px no-repeat}
+.hosts-grid .hosts h3.hnames{margin-top:0}
+@media(max-width:767px){.hosts-grid{grid-template-columns:1fr;gap:20px}}
+@media(min-width:768px){.hosts-grid .hosts h3.hnames span{font-size:clamp(.95rem,2vw,1.55rem)}}
+@media(max-width:767px){.hosts-grid .hosts{padding-left:1rem;padding-right:1rem}.hosts-grid .hosts .eyebrow{letter-spacing:.16em}}
+@media(min-width:768px) and (max-width:1099px){.hosts-grid .hosts{padding-left:1rem;padding-right:1rem}.hosts-grid .hosts .eyebrow{letter-spacing:.1em;white-space:nowrap}}
+@media(min-width:900px) and (max-width:1099px){.hosts-grid .hosts .eyebrow{letter-spacing:.18em}}
 .contacts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:860px;margin:30px auto 0}
 .contacts a{display:flex;justify-content:space-between;align-items:center;gap:10px;text-decoration:none;color:var(--ink);padding:16px 18px;border:1px solid rgba(197,155,71,.7);background:var(--ivory);border-radius:4px;transition:transform .2s,box-shadow .2s}
 .contacts a:hover,.contacts a:focus-visible{transform:translateY(-3px);box-shadow:0 8px 20px rgba(107,29,47,.14);outline:none}
@@ -508,11 +520,17 @@ html.gate-lock,html.gate-lock body{overflow:hidden}
 <section id="blessings">
   <div class="wrap">
     <div class="head reveal"><p class="eyebrow">Hosts &amp; elders</p><h2>With Love &amp; Blessings</h2><div class="diamond"><svg><use href="#i-dia"/></svg></div></div>
-    <article class="card hosts reveal">
-      <p class="eyebrow">A cordial invitation from</p>
-      <h3 class="hnames"><span>Smt. Rashmi Rahul Kashikar</span><span>Sh. Rahul Prafulchandra Kashikar</span><span>&amp; Chi. Ketan Rahul Kashikar</span></h3>
-      <p>Thakre Chowk, Main Road Deoli, Wardha - 442101</p>
-    </article>
+    <div class="hosts-grid">
+      <article class="card hosts reveal">
+        <p class="eyebrow">A cordial invitation from</p>
+        <h3 class="hnames"><span>Smt. Rashmi Rahul Kashikar</span><span>Sh. Rahul Prafulchandra Kashikar</span><span>&amp; Chi. Ketan Rahul Kashikar</span></h3>
+        <p>Thakre Chowk, Main Road Deoli, Wardha - 442101</p>
+      </article>
+      <article class="card hosts reveal">
+        <p class="eyebrow">In reverence &amp; love</p>
+        <h3 class="hnames"><span>Smt. Nilaprabha Prafulchandra Kashikar</span><span>Late Sh. Prafulchandra M. Kashikar</span><span>Smt. Saroj Ravi Kashikar</span><span>Sh. Ravi M. Kashikar</span></h3>
+      </article>
+    </div>
 
     <!-- ============ 7. CONTACTS ============ -->
     <div class="sub-h reveal"><p class="eyebrow">Invitation contact numbers</p><h2 style="font-size:clamp(1.8rem,5vw,2.4rem)">Person to Contact</h2></div>
