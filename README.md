@@ -5,7 +5,7 @@
 
 <!-- TYPING HERO SUBTITLE -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=700&size=24&duration=3000&pause=1000&color=8B263E&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=75&lines=%E2%9C%A8+Two+Hearts%2C+One+Royal+Celebration+%E2%9C%A8;%F0%9F%92%8D+Save+the+Date+%7C+27th+%26+28th+December+2026+%F0%9F%92%8D" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=700&size=24&duration=3000&pause=1000&color=8B263E&center=true&vCenter=true&multiline=true&repeat=true&width=780&height=75&lines=%E2%9C%A8+Two+Hearts%2C+One+Royal+Celebration+(and+Zero+Merge+Conflicts)+%E2%9C%A8;%F0%9F%92%8D+Save+the+Date+%7C+27th+%26+28th+December+2026+%E2%80%A2+Wardha+%F0%9F%92%8D" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -14,56 +14,58 @@
 <p>
   <img src="https://img.shields.io/badge/WEDDING-SAKSHI%20%26%20RAGHAV-5B1829?style=for-the-badge&logo=sparkles&logoColor=FAF6F0" alt="Wedding Badge"/>
   <img src="https://img.shields.io/badge/DATES-DEC%2027--28%2C%202026-C59B47?style=for-the-badge&logo=googlecalendar&logoColor=5B1829" alt="Dates Badge"/>
-  <img src="https://img.shields.io/badge/CITY-WARDHA%2C%20MH-8B263E?style=for-the-badge&logo=googlemaps&logoColor=FAF6F0" alt="City Badge"/>
-  <img src="https://img.shields.io/badge/DEPLOY-GITHUB%20ACTIONS-24292F?style=for-the-badge&logo=githubactions&logoColor=C59B47" alt="Deploy Badge"/>
+  <img src="https://img.shields.io/badge/VENUE-PRATAPGAD%20BANQUET%20HALL%2C%20WARDHA-8B263E?style=for-the-badge&logo=googlemaps&logoColor=FAF6F0" alt="Venue Badge"/>
+  <img src="https://img.shields.io/badge/VIBES-100%25%20ROYAL%20%26%20CAT%20APPROVED-24292F?style=for-the-badge&logo=github&logoColor=C59B47" alt="Vibes Badge"/>
 </p>
 
-<!-- ANIMATED STICKER DIVIDER -->
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGZ5ZzB2cG1kM2J4c29rM2J3OW90eDN1bmF1bXR2cG0wM3N0aG16eSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/l0HlBO7eyXzSZkJri/giphy.gif" width="90" alt="Sparkle Sticker" />
+<!-- PARTY CAT GIF -->
+<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="140" alt="Coding Cat Getting Ready for the Wedding" />
+<br/>
+<sub><i>Me aggressively pushing CSS fixes at 2 AM so the palace doors open smoothly</i> 🐾</sub>
 
 </div>
 
 ---
 
-## 👑 About The Royal Microsite
+## 👑 What's Inside This Royal Repo?
 
-> *"A bespoke, luxury digital wedding invitation crafted in warm ivory (`#FAF6F0`), deep royal maroon (`#5B1829`), and antique gold (`#C59B47`)—blending timeless Maharashtrian heritage with interactive modern web craftsmanship."*
+> *"Why send a boring PDF when you can ship a full-blown interactive palace entrance in pure HTML, CSS, and JavaScript?"*
 
 <table>
   <tr>
-    <td width="60%" valign="top">
-      <h3>✨ Key Highlights & Experience</h3>
+    <td width="62%" valign="top">
+      <h3>✨ Features Built to Impress the Guests</h3>
       <ul>
-        <li>🚪 <b>3D Palace Door Entrance:</b> Interactive hinged palace doors that swing open to reveal the invitation.</li>
-        <li>🎨 <b>Heritage Aesthetic:</b> Custom geometric lattice backdrop, double-bordered antique gold frames, and <i>Cormorant Garamond</i> editorial typography.</li>
-        <li>🪙 <b>Interactive Scratch-to-Reveal:</b> HTML5 Canvas gold-foil scratch card with dynamic sparkle bursts and threshold auto-reveal.</li>
-        <li>📱 <b>Mobile-First Luxury:</b> Fluidly adapts from widescreen desktop showcases to single-column handheld invitation cards.</li>
-        <li>⚡ <b>Zero-Bloat Architecture:</b> Pure semantic HTML5, modern CSS Grid/Flexbox, and vanilla JavaScript—zero framework overhead.</li>
+        <li>🚪 <b>3D Hinged Palace Doors:</b> Tap to swing open grand royal doors—dramatic entrance guaranteed, no bouncer required.</li>
+        <li>🪙 <b>Gold-Foil Scratch Card:</b> Interactive HTML5 Canvas scratch-to-reveal wedding dates with gold sparkle bursts (way cleaner than scratching lottery tickets).</li>
+        <li>🎨 <b>Royal Ivory & Maroon Palette:</b> Warm ivory (<code>#FAF6F0</code>), deep maroon (<code>#5B1829</code>), and antique gold (<code>#C59B47</code>) paired with <i>Cormorant Garamond</i> typography.</li>
+        <li>📱 <b>Pocket-Sized Perfection:</b> Looks regal on a 27-inch monitor and fits smoothly on every relative's phone screen.</li>
+        <li>⚡ <b>Single-File Speed:</b> Zero bloated frameworks—loads faster than relatives asking <i>"Toh shaadi kab hai?"</i></li>
       </ul>
     </td>
-    <td width="40%" align="center" valign="middle">
-      <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExd2V4aG91eTN0M3V1Z3B5aG96M2h2cGF1d3h2ZzB6c3h6bG16biZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/3o7TKSjRrfIPjeiVyM/giphy.gif" width="220" alt="Wedding Celebration Sticker"/>
+    <td width="38%" align="center" valign="middle">
+      <img src="https://media.giphy.com/media/mlvseq9yvZhba/giphy.gif" width="210" alt="Vibing Cat GIF"/>
       <br/>
-      <sub><b>✨ Crafted with Love & Blessings ✨</b></sub>
+      <sub><b>Actual footage of guests opening the invite 🐱💃</b></sub>
     </td>
   </tr>
 </table>
 
 ---
 
-## 🗓️ Event Overview
+## 🗓️ The Big Event
 
 <div align="center">
 
-| 🎊 Celebration | 📅 Dates | 📍 City | 🏛️ Venue |
-| :--- | :---: | :---: | :--- |
-| **Sakshi Weds Raghav** | **Dec 27 – 28, 2026** | **Wardha, Maharashtra** | **Pratapgad Banquet Hall** |
+| 🎊 Celebration | 📅 Dates | 🏛️ Venue | 📍 City |
+| :--- | :---: | :---: | :---: |
+| **Sakshi Weds Raghav** | **Dec 27 – 28, 2026** | **Pratapgad Banquet Hall** | **Wardha, Maharashtra** |
 
 </div>
 
 ---
 
-## 🛠️ Tech Stack & Architecture
+## 🛠️ Tech Stack & Project Map
 
 <div align="center">
 
@@ -79,8 +81,8 @@
 sakshi-weds-raghav/
 ├── 📂 .github/
 │   └── 📂 workflows/
-│       ├── ⚙️ deploy.yml        # Automated CI/CD deployment pipeline
-│       └── ⚙️ static.yml        # Static asset hosting workflow
+│       ├── ⚙️ deploy.yml        # Auto-deploys straight to GitHub Pages
+│       └── ⚙️ static.yml        # Static workflow magic
 ├── 📂 site/
-│   └── 🌐 index.html            # Complete self-contained luxury wedding microsite
-└── 📖 README.md                 # Project showcase
+│   └── 🌐 index.html            # The entire royal wedding microsite
+└── 📖 README.md                 # You are here (hi! 👋)
